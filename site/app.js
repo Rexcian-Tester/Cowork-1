@@ -8,7 +8,7 @@ const fmt=x=>bn(+(+x).toFixed(1));
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const SUBJ={Phy:"পদার্থবিজ্ঞান",Chem:"রসায়ন",Math:"উচ্চতর গণিত"};
 const SHORT={Phy:"পদার্থ",Chem:"রসায়ন",Math:"গণিত"};
-const EXAM=new Date("2026-12-19T00:00:00+06:00");
+const EXAM=new Date("2027-02-06T00:00:00+06:00");
 const yr=y=>y.startsWith("MT")?"মডেল টেস্ট-"+bn(y.slice(2).padStart(2,"0")):bn(y);
 const qn=q=>{const m=q.match(/^(\d+)([a-z]?)$/);const L={a:"ক",b:"খ",c:"গ",d:"ঘ",e:"ঙ"};return bn(m[1])+(m[2]?"("+L[m[2]]+")":"")};
 
@@ -87,7 +87,7 @@ function home(){
       </div>
     </div>
     <div class="card pad">
-      <div class="eyebrow">পরীক্ষা ১৯ ডিসেম্বর ২০২৬</div>
+      <div class="eyebrow">পরীক্ষা ৬ ফেব্রুয়ারি ২০২৭</div>
       <div class="count"><div><b>${bn(days)}</b><span>দিন বাকি</span></div><div><b>${bn(Math.ceil(days/7))}</b><span>সপ্তাহ</span></div></div>
       <p class="muted" style="margin:10px 0 0;font-size:14.5px">দ্বিতীয়বারের পরীক্ষার্থী · ১০ নম্বর আগেই কাটা · সংক্ষিপ্ত নয়, পূর্ণ সিলেবাস। তাই অধ্যায় ধরে ধরে নিশ্চিন্ত হওয়াই লক্ষ্য।</p>
     </div>
