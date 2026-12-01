@@ -458,7 +458,7 @@ function route(){
   app.onclick=null;
   document.querySelectorAll('#nav a').forEach(x=>x.classList.remove('on'));
   let nav='home';
-  if(a==='s'){nav=b;subjectPage(b)}
+  if(a==='s'){nav=b;subjectPage(b);if(window.MAT)MAT.subject(b)}
   else if(a==='c'){const [cid,flag]=rest.split('/');const c=findCh(cid);nav=c?c.sub:'home';chapterPage(cid,flag);if(window.MAT)MAT.chapter(cid)}
   else if(a==='bank'){nav='bank';bankPage()}
   else if(a==='map'){nav='map';mapPage()}
