@@ -134,7 +134,16 @@
    "url": "uploads/chem/electrochemistry-20261231-163419.pdf",
    "added": "2026-12-31T16:34:19.871Z",
    "path": "site/uploads/chem/electrochemistry-20261231-163419.pdf"
+  },
+  {
+   "id": "20270101-164916-pwa3",
+   "ch": "Phy:Geometrical Optics",
+   "title": "geometric-optics-revision",
+   "type": "file",
+   "url": "uploads/phy/geometrical-optics-20270101-164916.pdf",
+   "added": "2027-01-01T16:49:16.919Z",
+   "path": "site/uploads/phy/geometrical-optics-20270101-164916.pdf"
   }
  ],
- "updated": 1798734864856
+ "updated": 1798822162791
 }
