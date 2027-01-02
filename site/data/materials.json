@@ -179,7 +179,16 @@
    "url": "uploads/phy/magnetism-20270102-002722.pdf",
    "added": "2027-01-02T00:27:22.588Z",
    "path": "site/uploads/phy/magnetism-20270102-002722.pdf"
+  },
+  {
+   "id": "20270102-140459-jfv7",
+   "ch": "Phy:Nuclear Physics",
+   "title": "nuclear-physics-revision",
+   "type": "file",
+   "url": "uploads/phy/nuclear-physics-20270102-140459.pdf",
+   "added": "2027-01-02T14:04:59.293Z",
+   "path": "site/uploads/phy/nuclear-physics-20270102-140459.pdf"
   }
  ],
- "updated": 1798849646937
+ "updated": 1798898705338
 }
