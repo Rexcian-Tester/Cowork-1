@@ -152,7 +152,16 @@
    "url": "uploads/phy/astronomy-20270101-174341.pdf",
    "added": "2027-01-01T17:43:41.866Z",
    "path": "site/uploads/phy/astronomy-20270101-174341.pdf"
+  },
+  {
+   "id": "20270102-002627-wyrm",
+   "ch": "Phy:Electromagnetic Induction",
+   "title": "phy2-ch4-revision",
+   "type": "file",
+   "url": "uploads/phy/electromagnetic-induction-20270102-002627.pdf",
+   "added": "2027-01-02T00:26:27.693Z",
+   "path": "site/uploads/phy/electromagnetic-induction-20270102-002627.pdf"
   }
  ],
- "updated": 1798825425511
+ "updated": 1798849592657
 }
